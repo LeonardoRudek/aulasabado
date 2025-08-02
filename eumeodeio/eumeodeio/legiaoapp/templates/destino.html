@@ -1,0 +1,58 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8" />
+    <title>Destino Turístico - Chapada dos Veadeiros</title> 
+    <link rel="stylesheet" href="{% static 'css/estilo.css' %}" />
+    <style>
+        body {
+            background-color: rgb(66, 65, 65);
+            color: rgb(255, 255, 255);
+            font-weight: bold;
+        }
+
+        a:active {
+            color: green;
+        }
+
+        a:hover {
+            color: red;
+        }
+
+        div {
+            background-color: rgb(58, 58, 65);
+        }
+
+        /* Container que vai segurar as duas imagens lado a lado */
+        .images-container {
+            display: flex;
+            justify-content: center; /* centraliza horizontalmente */
+            gap: 20px; /* espaço entre as imagens */
+            margin: 20px 0;
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <ul>
+            <li><a href="/">Início</a></li>
+            <li><a href="/galeria">Galeria</a></li>
+        </ul>
+    </nav>
+
+    <h1>Destino Turístico: Chapada dos Veadeiros</h1>
+
+    <p>
+        A Chapada dos Veadeiros é um parque nacional localizado no estado de Goiás, Brasil. <br>
+        É famoso por suas paisagens deslumbrantes, cachoeiras, trilhas e biodiversidade rica. <br>
+        O parque é um destino popular para ecoturismo e aventura.
+    </p>
+
+    <p>
+        Entre as atrações estão a Cachoeira Santa Bárbara, o Vale da Lua, e o Mirante da Janela, <br>
+        locais que oferecem experiências únicas para os visitantes.
+    </p>
+
+</body>
+</html>

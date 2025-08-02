@@ -1,0 +1,82 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Sala de aula 01</title>
+    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+    <style>
+        body {
+            background-color: rgb(66, 65, 65);
+            color: rgb(255, 255, 255);
+            font-weight: bold;
+        }
+
+        a:active {
+            color: green;
+        }
+
+        a:hover {
+            color: red;
+        }
+
+        div {
+            background-color: rgb(58, 58, 65);
+        }
+
+        /* Container que vai segurar as duas imagens lado a lado */
+        .images-container {
+            display: flex;
+            justify-content: center; /* centraliza horizontalmente */
+            gap: 20px; /* espaço entre as imagens */
+            margin: 20px 0;
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <ul>
+            <li><a href="/destino">Destino Turístico</a></li>
+            <li><a href="/galeria">Galeria</a></li>
+        </ul>
+    </nav>
+
+    <h1 style="color:rgb(255, 0, 0);"> Legião Urbana</h1>
+    <h2> Banda brasileira de rock </h2>
+
+    <p style="color:rgb(255, 255, 255);">
+        Legião Urbana foi uma banda brasileira de rock formada em 1982, em Brasília por Renato Russo (vocais) <br>
+        Marcelo Bonfá (bateria), que contou com Dado Villa-Lobos (guitarra) e Renato Rocha (baixo) em sua formação mais conhecida.
+    </p>
+    <p style="color:rgb(255, 255, 255);">
+        O grupo encerrou suas atividades onze dias após o falecimento de Renato Russo, ocorrido em 11 de outubro de 1996.
+    </p>
+
+    <!-- Container com as duas imagens lado a lado -->
+    <div class="images-container">
+        <img src="static/imagens/legiao2.jpeg" alt="legiao 2" width="500" height="300" />
+        <img src="static/imagens/legiao.jpeg" alt="legiao" width="500" height="300" />
+        
+    </div>
+
+    <p>
+        Visite o
+        <a href="https://pt.wikipedia.org/wiki/Legi%C3%A3o_Urbana#:~:text=Legi%C3%A3o%20Urbana%20foi%20uma%20banda%20brasileira%20de%20rock,Rocha%20%28baixo%29%20em%20sua%20forma%C3%A7%C3%A3o%20mais%20conhecida.%20%5B3%5D">Site de Pesquisa</a>
+        !
+    </p>
+
+    <div>
+        <h3> Musicas mais Tocadas </h3>
+        <ul>
+            <li> - Tempo Perdido</li>
+            <li> - Pais e Filhos</li>
+            <li> - Faroeste Caboclo</li>
+            <li> - Eduardo e Mônica</li>
+            <li> - Ainda é cedo</li>
+            <li> - Será </li>
+        </ul>
+    </div>
+</body>
+</html>

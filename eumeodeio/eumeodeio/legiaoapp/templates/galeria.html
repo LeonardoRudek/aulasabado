@@ -1,0 +1,61 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8" />
+    <title>Galeria</title>
+    <link rel="stylesheet" href="{% static 'css/estilo.css' %}" />
+    <style>
+        body {
+            background-color: rgb(66, 65, 65);
+            color: rgb(255, 255, 255);
+            font-weight: bold;
+        }
+
+        a:active {
+            color: green;
+        }
+
+        a:hover {
+            color: red;
+        }
+
+        div {
+            background-color: rgb(58, 58, 65);
+        }
+
+        /* Container que vai segurar as duas imagens lado a lado */
+        .images-container {
+            display: flex;
+            justify-content: center; /* centraliza horizontalmente */
+            gap: 20px; /* espaço entre as imagens */
+            margin: 20px 0;
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <ul>
+            <li><a href="/">Início</a></li>
+            <li><a href="/destino">Destino Turístico</a></li>
+        </ul>
+    </nav>
+
+    <h1>Galeria de Fotos - Chapada dos Veadeiros</h1>
+
+    <div class="galeria">
+        <div class="foto">
+            <img src="https://www.guiachapadaveadeiros.com/wp-content/uploads/2019/10/cachoeira-santa-barbara-guia-chapada-veadeiros-cavalcante.jpg" alt="Cachoeira Santa Bárbara" width="500" height="300"  />
+            <p>Cachoeira Santa Bárbara – famosa por sua água azul cristalina.</p>
+        </div>
+        <div class="foto">
+            <img src="https://travessia.tur.br/wp-content/uploads/2021/04/IMG_4329-1024x683.jpg" alt="Vale da Lua" width="500" height="300" />
+            <p>Vale da Lua – formações rochosas únicas esculpidas pela água.</p>
+        </div>
+        <div class="foto">
+            <img src="https://www.viagensecaminhos.com/wp-content/uploads/2023/07/mirante-da-janela-2.jpg" alt="Mirante da Janela" width="500" height="300"  />
+            <p>Mirante da Janela – vista panorâmica das cachoeiras do parque.</p>
+        </div>
+    </div>
+</body>
+</html>
